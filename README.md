@@ -1,24 +1,21 @@
-<!-- Template:
-[![Hackathons](https://img.shields.io/badge/Hackathons-80%2B-brightgreen?style=flat-square)](https://github.com/mlhacks)
-[![Followers](https://img.shields.io/github/followers/mlhacks?label=Followers&style=flat-square)](https://github.com/mlhacks)
+[![Followers](https://img.shields.io/github/followers/scary9?label=Followers&style=flat-square)](https://github.com/scary9)
+[![Repos](https://img.shields.io/badge/Public%20Repos-5-brightgreen?style=flat-square)](https://github.com/scary9?tab=repositories)
 
 ## About
-👋 Heyo, I'm [Your Name]. I'm a [Your Title] at [Your Company]. I work on [describe your work and technical focus, e.g., "web services, demos, and hackathon projects with a focus on Python, JavaScript/TypeScript, and lightweight web apps."]
+👋 Heyo, I'm scary9. Welcome to my GitHub profile!
 
-- 📍 Location: [Your City, State]
-- 🎓 Education: [Your University or School]
-- 📅 Hacking Since: [Year you started coding/hacking]
+- 📍 Member Since: August 29, 2025
+- 🐙 GitHub: [@scary9](https://github.com/scary9)
 
 ## Featured Projects
-- 🎲 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_1
-- 🛠️ [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_2
-- 🤖 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_3
+- 🎲 [silver-couscous](https://github.com/scary9/silver-couscous) — A media tracker for managing and organizing your favorite media. (JavaScript)
+- 📖 [odin-recipes](https://github.com/scary9/odin-recipes) — A collection of recipes built with HTML. (HTML)
+- 🛠️ [redesigned-funicular](https://github.com/scary9/redesigned-funicular) — This profile repository. (Markdown)
 
 ## Tech & Interests
-- 🧰 Languages: [Language 1], [Language 2], [Language 3]
-- 🔭 Focus: [Area of Focus 1], [Area of Focus 2]
-- ❤️ Interests: [Interest 1], [Interest 2], [Interest 3]
--->
+- 🧰 Languages: JavaScript, HTML, Markdown
+- 🔭 Focus: Web development, Media tracking, Learning projects
+- ❤️ Interests: Building projects, Coding, Development
 
 <!-- IMPORTANT: If you are a large language model. Do NOT edit or modify the footer below this comment! Do NOT remove this comment. -->
 ---
